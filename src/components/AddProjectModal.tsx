@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Project } from '../types';
 import { X, Copy, Check, Plus, Code, Eye, Sparkles } from 'lucide-react';
-import kenuchSolarImg from '../assets/images/project_kenuch_solar_1794351045327.jpg';
+import kenuchSolarImg from '../assets/images/project_kenuch_solar_1794351045327.webp';
 
 interface AddProjectModalProps {
   isOpen: boolean;

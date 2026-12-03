@@ -44,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, toggleDarkMode }) => {
             href="#"
             className="text-lg sm:text-xl font-bold tracking-tight text-white hover:text-amber-400 transition-colors whitespace-nowrap shrink-0"
           >
-            Ebaye PraiseGod Ese
+            Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-xl sm:text-2xl">PraiseGod Ese</span>
           </a>
 
           {/* Zone 2: Clean single-line text navigation links */}
@@ -74,7 +74,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, toggleDarkMode }) => {
               href="#contact"
               className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-lg transition-colors whitespace-nowrap shadow-sm shadow-amber-400/20"
             >
-              <span>Get in Touch</span>
+              <span>Connect</span>
               <ArrowUpRight size={14} />
             </a>
 
@@ -109,7 +109,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, toggleDarkMode }) => {
               onClick={() => setMobileMenuOpen(false)}
               className="inline-flex items-center justify-center gap-2 mt-2 px-4 py-3 text-sm font-semibold text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-lg transition-colors"
             >
-              <span>Get in Touch</span>
+              <span>Connect</span>
               <ArrowUpRight size={16} />
             </a>
           </nav>

@@ -13,7 +13,7 @@ export const PhilosophySection: React.FC = () => {
         <div className="space-y-2">
           <p className="text-xs uppercase font-mono tracking-widest text-amber-400">06. MY PHILOSOPHY</p>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            The Mindset Behind the Code & Robotics
+            The Mindset Behind the <span className="font-editorial italic font-semibold text-amber-300 text-[1.1em]">Code &amp; Robotics</span>
           </h2>
         </div>
 
@@ -23,9 +23,9 @@ export const PhilosophySection: React.FC = () => {
             <Quote size={22} />
           </div>
 
-          <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white leading-snug tracking-tight text-balance">
+          <h3 className="font-editorial text-3xl sm:text-4xl md:text-5xl font-semibold text-white leading-snug tracking-normal text-balance">
             &ldquo;Your background is the foundation you stand upon, <br className="hidden sm:inline" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-white underline decoration-amber-400/40 underline-offset-8">
+            <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-white underline decoration-amber-400/40 underline-offset-8">
               never the ceiling that defines how high you can build.
             </span>&rdquo;
           </h3>
@@ -34,7 +34,7 @@ export const PhilosophySection: React.FC = () => {
             <p>
               When others see constraints, I see the raw materials for innovation. Give me a challenge, and I will find the logic. Give me an idea, and I will engineer the reality.
             </p>
-            <p className="text-slate-400 text-sm sm:text-base font-medium italic">
+            <p className="font-editorial text-slate-300 text-lg sm:text-xl font-medium italic">
               &ldquo;I don&apos;t just ask how technology works—I dismantle the boundaries, understand the mechanics, and build something meaningful of my own.&rdquo;
             </p>
           </div>

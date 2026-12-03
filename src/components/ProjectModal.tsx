@@ -63,6 +63,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           <img
             src={project.image}
             alt={project.title}
+            decoding="async"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
@@ -74,7 +75,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               {project.title}
             </h2>
-            <p className="text-sm font-medium text-amber-400/90 mt-1">
+            <p className="font-editorial italic text-base sm:text-lg font-medium text-amber-300/95 mt-1">
               {project.subtitle}
             </p>
           </div>

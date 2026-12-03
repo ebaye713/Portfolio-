@@ -28,9 +28,9 @@ export const Footer: React.FC = () => {
           {/* Brand Wordmark & Tagline */}
           <div className="space-y-1 text-center lg:text-left">
             <p className="text-sm font-bold text-white tracking-tight">
-              Ebaye PraiseGod Ese
+              Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-base">PraiseGod Ese</span>
             </p>
-            <p className="text-slate-400">
+            <p className="text-slate-400 font-editorial italic text-sm">
               Building Ideas · Creating Solutions · Shaping Tomorrow.
             </p>
           </div>

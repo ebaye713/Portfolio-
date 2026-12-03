@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowRight, Code2, Bot, Lightbulb, ExternalLink } from 'lucide-react';
-import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.jpg';
+import { ArrowRight, ArrowDown, Code2, Bot, Lightbulb } from 'lucide-react';
+import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.webp';
 
 export const Hero: React.FC = () => {
   // Dynamic typing & wiping animation
@@ -73,9 +73,9 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Oversized Headline */}
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-balance">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.08] text-balance">
               Building Ideas. <br className="hidden sm:inline" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-white">
+              <span className="font-editorial italic font-semibold tracking-normal text-[1.12em] text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-white pr-1">
                 Creating Solutions.
               </span> <br className="hidden sm:inline" />
               Shaping Tomorrow.
@@ -128,10 +128,10 @@ export const Hero: React.FC = () => {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-4 py-3.5 text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-amber-300 hover:text-slate-950 bg-amber-400/10 hover:bg-amber-400 border border-amber-400/30 hover:border-amber-400 rounded-xl transition-all active:scale-[0.98]"
               >
-                <span>Let&apos;s Connect</span>
-                <ExternalLink size={14} />
+                <span>Connect</span>
+                <ArrowDown size={15} />
               </a>
             </div>
 
@@ -154,6 +154,9 @@ export const Hero: React.FC = () => {
                   <img
                     src={facePortraitImg}
                     alt="Ebaye PraiseGod Ese face portrait"
+                    loading="eager"
+                    decoding="sync"
+                    fetchPriority="high"
                     className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     referrerPolicy="no-referrer"
                   />
@@ -163,7 +166,7 @@ export const Hero: React.FC = () => {
                   {/* Floating Identity Overlay */}
                   <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-slate-900/90 backdrop-blur-md border border-slate-800 text-left">
                     <p className="text-base font-bold text-white">Ebaye PraiseGod Ese</p>
-                    <p className="text-xs text-amber-400 font-medium">Developer & Robotics Innovator</p>
+                    <p className="font-editorial italic text-sm text-amber-300 font-medium">Developer &amp; Robotics Innovator</p>
                     <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400 border-t border-slate-800/80 pt-2">
                       <span>Nigeria · Global Ambition</span>
                       <span className="font-mono tabular-nums text-slate-300">Team Galaxy Alum</span>
@@ -178,7 +181,7 @@ export const Hero: React.FC = () => {
         {/* Below-the-Split: Full-Width 4-Column Metric Strip */}
         <div className="mt-16 pt-10 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="space-y-1">
-            <p className="text-2xl sm:text-3xl font-extrabold text-white font-mono tabular-nums">8+</p>
+            <p className="text-2xl sm:text-3xl font-extrabold text-white font-mono tabular-nums">12+</p>
             <p className="text-xs sm:text-sm font-medium text-slate-400">Featured Projects Completed</p>
           </div>
           <div className="space-y-1">

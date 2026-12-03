@@ -1,6 +1,6 @@
 import React from 'react';
-import { Compass, Cpu, Target, Award, CheckCircle2 } from 'lucide-react';
-import soloOutdoorImg from '../assets/images/ebaye_solo_outdoor_1794352126353.jpg';
+import { Compass, Cpu, Target, CheckCircle2 } from 'lucide-react';
+import soloOutdoorImg from '../assets/images/ebaye_solo_outdoor_1794352126353.webp';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -11,7 +11,7 @@ export const AboutSection: React.FC = () => {
         <div className="space-y-2 mb-16">
           <p className="text-xs uppercase font-mono tracking-widest text-amber-400">01. WHO I AM</p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Curiosity, Discipline, and the Drive to Build.
+            Curiosity, Discipline, and the <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Drive to Build.</span>
           </h2>
           <p className="text-slate-400 max-w-2xl text-base">
             From coding web platforms that generate measurable business revenue to wiring competitive tournament robots, here is the philosophy that powers my work.
@@ -31,6 +31,8 @@ export const AboutSection: React.FC = () => {
                   <img
                     src={soloOutdoorImg}
                     alt="Ebaye PraiseGod Ese - Developer, Innovator and Robotics Competitor"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                   />

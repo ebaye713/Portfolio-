@@ -18,7 +18,7 @@ export const SkillsSection: React.FC = () => {
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">03. MY SKILLS</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Technical Stack & Mindset Matrix
+              Technical Stack &amp; <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Mindset Matrix</span>
             </h2>
             <p className="text-slate-400 max-w-xl text-base">
               A balanced blend of web technologies, hardware robotics engineering, and strategic problem-solving.

@@ -35,7 +35,7 @@ export const TestimonialsSection: React.FC = () => {
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">WHAT CLIENTS & PARTNERS SAY</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Trusted by Businesses, Mentors & Teams
+              Trusted by Businesses, <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Mentors &amp; Teams</span>
             </h2>
             <p className="text-slate-400 max-w-xl text-base">
               Real feedback from commercial clients, robotics mentors, and technical collaborators who have worked directly with Ebaye.
@@ -90,7 +90,7 @@ export const TestimonialsSection: React.FC = () => {
 
             {/* Testimonial Quote */}
             <div className="min-h-[120px] flex items-center">
-              <p className="text-lg sm:text-2xl text-slate-100 font-medium leading-relaxed italic transition-opacity duration-300">
+              <p className="font-editorial text-xl sm:text-3xl text-slate-100 font-medium leading-relaxed italic transition-opacity duration-300">
                 &ldquo;{current.quote}&rdquo;
               </p>
             </div>
@@ -140,7 +140,7 @@ export const TestimonialsSection: React.FC = () => {
                   onClick={() => setActiveIndex(i % total)}
                   className="w-[320px] sm:w-[380px] shrink-0 p-5 rounded-2xl bg-slate-900/60 border border-slate-800/90 hover:border-amber-400/50 hover:bg-slate-900 transition-all cursor-pointer flex flex-col justify-between"
                 >
-                  <p className="text-xs sm:text-sm text-slate-300 line-clamp-3 italic mb-4 leading-relaxed">
+                  <p className="font-editorial text-sm sm:text-base text-slate-200 line-clamp-3 italic mb-4 leading-relaxed">
                     &ldquo;{item.quote}&rdquo;
                   </p>
                   <div className="pt-3 border-t border-slate-800 text-xs">

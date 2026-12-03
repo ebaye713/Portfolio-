@@ -24,6 +24,15 @@ export default function App() {
   const [darkMode, setDarkMode] = useState<boolean>(true);
 
   useEffect(() => {
+    if (!window.location.hash) {
+      if ('scrollRestoration' in window.history) {
+        window.history.scrollRestoration = 'manual';
+      }
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }, []);
+
+  useEffect(() => {
     if (darkMode) {
       document.documentElement.classList.add('dark');
     } else {

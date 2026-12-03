@@ -1,10 +1,15 @@
 import { Project } from '../types';
-import kenuchSolarImg from '../assets/images/project_kenuch_solar_1794351045327.jpg';
-import awaDecorationImg from '../assets/images/project_awa_decoration_1794519609460.jpg';
-import pittaSantoriniImg from '../assets/images/project_pitta_santorini_1794644284810.jpg';
-import naginaGrillImg from '../assets/images/project_nagina_grill_1794644284476.jpg';
-import prettyAngelImg from '../assets/images/project_pretty_angel_1794644285092.jpg';
-import cutLabelImg from '../assets/images/project_cut_label_1794644285139.jpg';
+import kenuchSolarImg from '../assets/images/project_kenuch_solar_1794351045327.webp';
+import awaDecorationImg from '../assets/images/project_awa_decoration_1794519609460.webp';
+import pittaSantoriniImg from '../assets/images/project_pitta_santorini_1794644284810.webp';
+import naginaGrillImg from '../assets/images/project_nagina_grill_1794644284476.webp';
+import prettyAngelImg from '../assets/images/project_pretty_angel_1794644285092.webp';
+import cutLabelImg from '../assets/images/project_cut_label_1794644285139.webp';
+import solesHeelsImg from '../assets/images/project_soles_heels_millharbour_1796332072546.webp';
+import aaAutosImg from '../assets/images/project_aa_autos_1796332073570.webp';
+import cobornMotorsImg from '../assets/images/project_coborn_motors_1796332072621.webp';
+import wellHeeledImg from '../assets/images/project_well_heeled_1796332073695.webp';
+import teamGalaxyImg from '../assets/images/team_galaxy_arena.webp';
 
 /**
  * ============================================================================
@@ -47,6 +52,90 @@ import cutLabelImg from '../assets/images/project_cut_label_1794644285139.jpg';
  */
 
 export const projectsData: Project[] = [
+  {
+    id: "soles-and-heels-millharbour",
+    title: "Soles & Heels Millharbour",
+    subtitle: "Master Cobblers, Watchmakers, Leather Restorers & Key Cutting — London E14",
+    category: "Digital Branding",
+    description: "A refined craft and local-service web platform for 5.0-star rated master cobblers and watchmakers at 44 Millharbour, Canary Wharf (London E14 9DJ)—highlighting Vibram sole replacements, luxury bag restoration, watch servicing, and WhatsApp drop-off bookings.",
+    longDescription: "Built for Soles & Heels Millharbour near Canary Wharf, this editorial-grade service site pairs a warm stone (#EDECE8), deep navy (#13233A), and burgundy (#7B232D) palette with Cormorant Garamond, Plus Jakarta Sans, and JetBrains Mono typography. Visitors can explore specialist craft services and book drop-offs or enquire directly via WhatsApp.",
+    image: solesHeelsImg,
+    tags: ["Digital Branding", "Cormorant Garamond", "WhatsApp Booking", "Local Service UI", "React"],
+    features: [
+      "Specialist breakdown for shoe & heel repairs, Vibram soles, and luxury bag restoration",
+      "Watch repair & precision key cutting service guides tailored for Canary Wharf professionals",
+      "Direct WhatsApp enquiry and drop-off booking conversion flow",
+      "Editorial serif and monospace visual hierarchy with high-priority hero media preloading"
+    ],
+    link: "https://soles-and-heels-millharbour.vercel.app/",
+    client: "Soles & Heels Millharbour (London E14)",
+    year: "2026",
+    featured: true,
+    highlights: "Tailored for a 5.0-star rated Canary Wharf craft workshop with WhatsApp booking."
+  },
+  {
+    id: "aa-autos-elite",
+    title: "AA Autos",
+    subtitle: "Precision Auto Repairs, Servicing & Dealer-Level Diagnostics — London E3",
+    category: "Web Development",
+    description: "An authoritative dark-themed automotive workshop website for 5.0-star rated AA Autos at 410 St Paul's Way, Mile End (London E3 4AG), spotlighting mechanical servicing, dealer-level vehicle diagnostics, and general maintenance.",
+    longDescription: "Engineered for AA Autos in Mile End, London E3, the interface uses a high-contrast obsidian (#0B0C0E) and crisp metallic off-white (#F4F5F7) palette paired with amber accents, Archivo display headers, and DM Sans body copy. Built to convert local motorists quickly with transparent service scopes and fast workshop contact.",
+    image: aaAutosImg,
+    tags: ["React", "Archivo Typography", "Automotive UI", "Dark Mode Architecture", "Responsive Web"],
+    features: [
+      "Clear breakdown of dealer-level diagnostics, mechanical servicing, and general repairs",
+      "High-contrast obsidian and amber workshop design language built for legibility",
+      "Mile End (London E3 4AG) location targeting and rapid customer inquiry paths",
+      "Preloaded workshop bay imagery for fast initial hero rendering"
+    ],
+    link: "https://aa-autos-elite.vercel.app",
+    client: "AA Autos (London E3)",
+    year: "2026",
+    featured: true,
+    highlights: "5.0-star rated Mile End garage web presence built with precision dark industrial styling."
+  },
+  {
+    id: "coborn-motors",
+    title: "Coborn Motors",
+    subtitle: "Independent Auto Repairs, Diagnostics & Pre-MOT Checks — Bow, London E3",
+    category: "Web Development",
+    description: "A clean, trust-centered automotive service website for Coborn Motors at 57 Coborn Road, Bow (London E3 2DB)—highlighting independent mechanical diagnostics, scheduled vehicle servicing, pre-MOT checks, and a 4.8-star rating across 32 Google reviews.",
+    longDescription: "Designed to give East London drivers immediate confidence, Coborn Motors pairs a crisp slate-white (#F8FAFC) canvas, deep navy ink (#0F172A), and cobalt blue (#1D4ED8) accents with Archivo and Plus Jakarta Sans typography. The site emphasizes transparent pre-MOT preparation, scheduled maintenance, and verified customer trust.",
+    image: cobornMotorsImg,
+    tags: ["React", "Automotive Servicing", "Trust & Reviews", "Clean UI", "Responsive Design"],
+    features: [
+      "Showcases mechanical diagnostics, scheduled servicing, and comprehensive pre-MOT checks",
+      "Highlights 4.8-star reputation across 32 verified Google reviews",
+      "Crisp light-mode visual system in deep slate and cobalt blue for clear service scanning",
+      "Bow, London E3 2DB location details and streamlined driver booking flows"
+    ],
+    link: "https://coborn-motors.vercel.app",
+    client: "Coborn Motors (Bow, London E3)",
+    year: "2026",
+    featured: true,
+    highlights: "Built around a 4.8-star local garage reputation with clear pre-MOT & diagnostic scopes."
+  },
+  {
+    id: "well-heeled",
+    title: "Well Heeled",
+    subtitle: "Traditional Shoe Repairs, Goodyear-Welted Restoration & Engraving — Bethnal Green",
+    category: "Digital Branding",
+    description: "A heritage craft website for Well Heeled at 443 Bethnal Green Road (London E2 9QH), showcasing traditional shoe repairs, Goodyear-welted footwear restoration, precision key cutting, and engraving backed by 4.8 stars across 186 Google reviews.",
+    longDescription: "Crafted in an espresso-dark (#12100E) and warm cream (#FAF9F6) palette with burnished gold (#C59348) highlights and Fraunces serif typography, the Well Heeled platform honors traditional London cobbling. It brings 186+ customer reviews, artisan boot restoration, key cutting, and direct phone contact (020 7739 3608) into a refined digital experience.",
+    image: wellHeeledImg,
+    tags: ["Digital Branding", "Fraunces Serif", "Heritage Craft", "Local SEO", "Artisanal UI"],
+    features: [
+      "Dedicated showcase for Goodyear-welted footwear restoration and traditional shoe repairs",
+      "Covers precision key cutting, leather restoration, and bespoke engraving services",
+      "Showcases 4.8-star social proof across 186 Google reviews in Bethnal Green",
+      "Warm espresso-and-gold editorial design with direct click-to-call (020 7739 3608)"
+    ],
+    link: "https://well-heeled-omega.vercel.app/",
+    client: "Well Heeled (Bethnal Green, London E2)",
+    year: "2026",
+    featured: true,
+    highlights: "Heritage craft digital storefront showcasing 186+ verified Google reviews."
+  },
   {
     id: "pitta-santorini",
     title: "Pitta Santorini",
@@ -181,7 +270,7 @@ export const projectsData: Project[] = [
     category: "Robotics & Hardware",
     description: "An advanced robotics innovation project demonstrating multidisciplinary engineering, custom aluminum structural chassis, microcontroller firmware, and creative problem-solving.",
     longDescription: "The GIDEL project represents an in-depth exploration into automated robotic actuation and sensor-driven feedback systems. Ebaye tackled hardware design, wiring architecture, motor servo calibration, and embedded logic to create a functional prototype capable of precision movement and telemetry acquisition under varying workspace constraints.",
-    image: "/assets/aistudio/IMG-20261011-WA0009_e6ee9516.jpg",
+    image: teamGalaxyImg,
     tags: ["Robotics", "Embedded Firmware", "Hardware Prototyping", "Sensor Integration", "Python"],
     features: [
       "Custom multi-axis robotic arm with articulated gripper mechanism",
@@ -202,7 +291,7 @@ export const projectsData: Project[] = [
     category: "Robotics & Hardware",
     description: "Competitive robotics engagement representing Team Galaxy in national and international youth robotics tournaments (FIRST Tech Challenge / Coding Age platform), building tournament robots and solving intense arena challenges.",
     longDescription: "As an active member of Team Galaxy, Ebaye participated in high-stakes robotics competitions that required rapid mechanical iteration, strategic match planning, real-time pit maintenance, and collaborative engineering. Representing the team in competitive robotics arenas demonstrated technical dexterity, calm problem-solving under clock pressure, and deep team cohesion.",
-    image: "/assets/aistudio/IMG-20261011-WA0009_e6ee9516.jpg",
+    image: teamGalaxyImg,
     tags: ["Competitive Robotics", "FIRST / Coding Age", "Team Leadership", "Rapid Prototyping", "Systems Engineering"],
     features: [
       "Represented Team Galaxy in international competitive robotics circuits",

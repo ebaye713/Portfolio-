@@ -90,9 +90,9 @@ export const experienceAchievements = [
   {
     year: "2025 – 2026",
     title: "Lead Web Developer & Digital Brand Consultant",
-    organization: "Pitta Santorini, Nagina Grill, PrettyAngel's, Cut Label, Kenuch Solar & Awa Decoration",
-    description: "Engineered and deployed responsive commercial websites across UK hospitality, fashion retail, renewable energy, and event styling businesses—complete with Schema.org local SEO, Deliveroo integration, and custom brand systems.",
-    metric: "6 Live Client Sites"
+    organization: "10+ Live UK & International Client Websites",
+    description: "Engineered and deployed responsive commercial websites across London automotive workshops (AA Autos, Coborn Motors), heritage craft & cobbler ateliers (Soles & Heels Millharbour, Well Heeled), UK hospitality & fashion retail (Pitta Santorini, Nagina Grill, PrettyAngel's, Cut Label), renewable energy (Kenuch Solar), and event styling (Awa Decoration).",
+    metric: "10 Live Client Sites"
   },
   {
     year: "2024 – 2026",

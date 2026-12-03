@@ -1,8 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Project } from '../types';
 import { projectsData } from '../data/projects';
-import { ProjectModal } from './ProjectModal';
 import { ArrowUpRight, ExternalLink } from 'lucide-react';
+
+const ProjectModal = lazy(() =>
+  import('./ProjectModal').then((mod) => ({ default: mod.ProjectModal }))
+);
 
 export const ProjectsSection: React.FC = () => {
   const [projects] = useState<Project[]>(projectsData);
@@ -24,7 +27,7 @@ export const ProjectsSection: React.FC = () => {
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">04. SELECTED PROJECTS</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Featured Engineering & Digital Works
+              Featured Engineering &amp; <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Digital Works</span>
             </h2>
             <p className="text-slate-400 max-w-xl text-base">
               A curated selection of live commercial client websites, digital branding platforms, and competitive robotics systems.
@@ -66,6 +69,8 @@ export const ProjectsSection: React.FC = () => {
                     <img
                       src={project.image}
                       alt={project.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       referrerPolicy="no-referrer"
                     />
@@ -159,11 +164,15 @@ export const ProjectsSection: React.FC = () => {
           })}
         </div>
 
-        {/* Modal Deep Dive */}
-        <ProjectModal
-          project={activeModalProject}
-          onClose={() => setActiveModalProject(null)}
-        />
+        {/* Modal Deep Dive (lazy loaded only when opened) */}
+        {activeModalProject && (
+          <Suspense fallback={null}>
+            <ProjectModal
+              project={activeModalProject}
+              onClose={() => setActiveModalProject(null)}
+            />
+          </Suspense>
+        )}
 
       </div>
     </section>

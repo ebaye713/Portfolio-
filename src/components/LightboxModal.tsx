@@ -140,6 +140,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
           <img
             src={currentPhoto.image}
             alt={currentPhoto.title}
+            decoding="async"
             className="max-h-[66vh] max-w-full object-contain rounded-2xl shadow-2xl border border-slate-800"
             referrerPolicy="no-referrer"
           />
@@ -183,6 +184,8 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />

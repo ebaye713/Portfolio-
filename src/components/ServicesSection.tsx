@@ -10,7 +10,7 @@ export const ServicesSection: React.FC = () => {
       description: "Building modern, responsive, and high-performance websites for businesses and individuals tailored for conversion, speed, and seamless cross-device experiences.",
       deliverables: ["Responsive Websites & SPAs", "Clean Semantic HTML/CSS/JS", "Lead Capture & Contact Portals", "SEO & Speed Optimization"],
       tag: "Code & Web",
-      projectReference: "Pitta Santorini, Nagina Grill, Cut Label"
+      projectReference: "AA Autos, Coborn Motors, Pitta Santorini"
     },
     {
       num: "02",
@@ -28,7 +28,7 @@ export const ServicesSection: React.FC = () => {
       description: "Exploring digital business models, building sustainable ideas, and understanding how applied technology creates tangible commercial value for businesses.",
       deliverables: ["Digital Brand Strategy", "Customer Funnel Optimization", "Product-Market Discovery", "Tech-Enabled Value Creation"],
       tag: "Business & Growth",
-      projectReference: "PrettyAngel's Boutique, Kenuch Solar"
+      projectReference: "Soles & Heels, Well Heeled, PrettyAngel's"
     },
     {
       num: "04",
@@ -58,7 +58,7 @@ export const ServicesSection: React.FC = () => {
         <div className="space-y-2 mb-16">
           <p className="text-xs uppercase font-mono tracking-widest text-amber-400">02. WHAT I DO</p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Interdisciplinary Capabilities. Real-World Execution.
+            Interdisciplinary Capabilities. <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Real-World Execution.</span>
           </h2>
           <p className="text-slate-400 max-w-2xl text-base">
             Combining software engineering, competitive robotics innovation, and business acumen to build impactful digital and physical solutions.

@@ -1,6 +1,7 @@
 import { GalleryPhoto } from '../types';
-import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.jpg';
-import soloOutdoorImg from '../assets/images/ebaye_solo_outdoor_1794352126353.jpg';
+import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.webp';
+import soloOutdoorImg from '../assets/images/ebaye_solo_outdoor_1794352126353.webp';
+import teamGalaxyImg from '../assets/images/team_galaxy_arena.webp';
 
 /**
  * ============================================================================
@@ -25,7 +26,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     id: "team-galaxy-robotics-competition",
     title: "Team Galaxy in the Arena",
     category: "Robotics & Engineering",
-    image: "/assets/aistudio/IMG-20261011-WA0009_e6ee9516.jpg",
+    image: teamGalaxyImg,
     date: "Competition Season 2026",
     caption: "Ebaye PraiseGod Ese and teammates fine-tuning the tournament competition robot at the FIRST / Coding Age national robotics arena.",
     context: "International / National Youth Robotics Competition Arena with Team Galaxy & F.G.C. Ikom",

@@ -126,7 +126,7 @@ export const ContactSection: React.FC = () => {
         <div className="space-y-2 mb-16">
           <p className="text-xs uppercase font-mono tracking-widest text-amber-400">07. LET&apos;S CONNECT</p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Let&apos;s Build Something Meaningful Together.
+            Let&apos;s Build Something <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Meaningful Together.</span>
           </h2>
           <p className="text-slate-400 max-w-2xl text-base">
             Whether you have a commercial web project, a robotics engineering venture, or want to discuss an innovative idea, my inbox is open.
@@ -262,7 +262,6 @@ export const ContactSection: React.FC = () => {
                       <div className="pt-2">
                         <input
                           type="text"
-                          autoFocus
                           placeholder="e.g. Kenneth Uche / Solar Partners"
                           value={formData.name}
                           onChange={(e) => {
@@ -300,7 +299,6 @@ export const ContactSection: React.FC = () => {
                       <div className="pt-2">
                         <input
                           type="email"
-                          autoFocus
                           placeholder="name@company.com"
                           value={formData.email}
                           onChange={(e) => {
@@ -378,7 +376,6 @@ export const ContactSection: React.FC = () => {
                       <div className="pt-2">
                         <textarea
                           rows={4}
-                          autoFocus
                           placeholder="Describe the scope, objectives, or challenge you want to tackle together..."
                           value={formData.message}
                           onChange={(e) => {

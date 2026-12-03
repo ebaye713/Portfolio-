@@ -11,7 +11,7 @@ export const ExperienceSection: React.FC = () => {
         <div className="space-y-2 mb-16">
           <p className="text-xs uppercase font-mono tracking-widest text-amber-400">05. EXPERIENCE & ACHIEVEMENTS</p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Milestones of a Relentless Builder
+            Milestones of a <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Relentless Builder</span>
           </h2>
           <p className="text-slate-400 max-w-2xl text-base">
             From the competitive pressure of youth robotics arenas to deploying commercial websites that drive client growth.

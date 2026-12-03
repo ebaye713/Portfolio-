@@ -1,7 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { galleryPhotos } from '../data/gallery';
-import { LightboxModal } from './LightboxModal';
 import { Maximize2 } from 'lucide-react';
+
+const LightboxModal = lazy(() =>
+  import('./LightboxModal').then((mod) => ({ default: mod.LightboxModal }))
+);
 
 export const GallerySection: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -22,7 +25,7 @@ export const GallerySection: React.FC = () => {
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">DYNAMIC GALLERY</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              In the Arena: Innovation, Teamwork & Leadership
+              In the Arena: <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Innovation, Teamwork &amp; Leadership</span>
             </h2>
             <p className="text-slate-400 max-w-xl text-base">
               A dynamic visual archive documenting tournament robotics with Team Galaxy, technical milestones, and personal journey.
@@ -69,6 +72,8 @@ export const GallerySection: React.FC = () => {
                 <img
                   src={photo.image}
                   alt={photo.title}
+                  loading="lazy"
+                  decoding="async"
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
@@ -100,14 +105,16 @@ export const GallerySection: React.FC = () => {
           })}
         </div>
 
-        {/* Lightbox Modal */}
+        {/* Lightbox Modal (lazy loaded only when opened) */}
         {activeLightboxIndex !== null && (
-          <LightboxModal
-            photos={filteredPhotos}
-            initialIndex={activeLightboxIndex}
-            isOpen={activeLightboxIndex !== null}
-            onClose={() => setActiveLightboxIndex(null)}
-          />
+          <Suspense fallback={null}>
+            <LightboxModal
+              photos={filteredPhotos}
+              initialIndex={activeLightboxIndex}
+              isOpen={activeLightboxIndex !== null}
+              onClose={() => setActiveLightboxIndex(null)}
+            />
+          </Suspense>
         )}
 
       </div>
