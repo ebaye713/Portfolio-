@@ -2,6 +2,7 @@ import { GalleryPhoto } from '../types';
 import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.webp';
 import soloOutdoorImg from '../assets/images/ebaye_solo_outdoor_1794352126353.webp';
 import teamGalaxyImg from '../assets/images/team_galaxy_arena.webp';
+import jeroffCertImg from '../assets/images/jeroff_frontend_certificate.webp';
 
 /**
  * ============================================================================
@@ -51,6 +52,16 @@ export const galleryPhotos: GalleryPhoto[] = [
     caption: "Ebaye PraiseGod Ese on campus exploring tech opportunities, software development, and engineering initiatives.",
     context: "Innovation & Fellowship Gathering",
     aspect: "portrait"
+  },
+  {
+    id: "jeroff-frontend-certificate",
+    title: "Frontend Web Development Certificate",
+    category: "Certifications",
+    image: jeroffCertImg,
+    date: "17th October, 2025",
+    caption: "Verified Certificate of Completion in Frontend Web Development issued by Jeroff Tech (Ref: FWD/C02500015 · RC: 9013609).",
+    context: "JeroffTech Professional Training Program",
+    aspect: "landscape"
   }
 
   /* 

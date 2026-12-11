@@ -10,7 +10,7 @@ export const GallerySection: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeLightboxIndex, setActiveLightboxIndex] = useState<number | null>(null);
 
-  const categories = ['All', 'Robotics & Engineering', 'Portraits', 'Campus & Innovation'];
+  const categories = ['All', 'Certifications', 'Robotics & Engineering', 'Portraits', 'Campus & Innovation'];
 
   const filteredPhotos = selectedCategory === 'All'
     ? galleryPhotos
@@ -25,11 +25,8 @@ export const GallerySection: React.FC = () => {
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">DYNAMIC GALLERY</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              In the Arena: <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Innovation, Teamwork &amp; Leadership</span>
+              In the Arena: <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Moments &amp; Credentials</span>
             </h2>
-            <p className="text-slate-400 max-w-xl text-base">
-              A dynamic visual archive documenting tournament robotics with Team Galaxy, technical milestones, and personal journey.
-            </p>
           </div>
 
           {/* Category Tabs */}

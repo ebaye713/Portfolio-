@@ -19,7 +19,7 @@ export interface Project {
 export interface GalleryPhoto {
   id: string;
   title: string;
-  category: 'Robotics & Engineering' | 'Portraits' | 'Campus & Innovation';
+  category: 'Robotics & Engineering' | 'Portraits' | 'Campus & Innovation' | 'Certifications';
   image: string;
   date: string;
   caption: string;

@@ -14,27 +14,27 @@ export const ProjectsSection: React.FC = () => {
 
   const categories = ['All', 'Web Development', 'Robotics & Hardware', 'Digital Branding'];
 
-  const filteredProjects = selectedCategory === 'All'
-    ? projects
-    : projects.filter((p) => p.category === selectedCategory);
+  const filteredProjects =
+    selectedCategory === 'All'
+      ? projects
+      : projects.filter((p) => p.category === selectedCategory);
 
   return (
     <section id="projects" className="py-24 border-t border-slate-900 bg-slate-950/60 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
+
+        {/* Headline-Only Section Header + Category Filter */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="space-y-2">
             <p className="text-xs uppercase font-mono tracking-widest text-amber-400">04. SELECTED PROJECTS</p>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Featured Engineering &amp; <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Digital Works</span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight text-balance">
+              Featured Engineering &amp;{' '}
+              <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">
+                Digital Works
+              </span>
             </h2>
-            <p className="text-slate-400 max-w-xl text-base">
-              A curated selection of live commercial client websites, digital branding platforms, and competitive robotics systems.
-            </p>
           </div>
 
-          {/* Action Row: Category Filter Controls */}
           <div className="flex items-center gap-1 p-1 bg-slate-900 border border-slate-800 rounded-xl overflow-x-auto">
             {categories.map((cat) => (
               <button
@@ -52,7 +52,7 @@ export const ProjectsSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Bento Grid Showcase (§2.A) */}
+        {/* Clean Headline-First Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {filteredProjects.map((project) => {
             const hasLiveUrl = Boolean(project.link && project.link !== '#');
@@ -64,7 +64,6 @@ export const ProjectsSection: React.FC = () => {
                 className="group cursor-pointer rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-slate-700 hover:bg-slate-900 transition-all duration-300 overflow-hidden flex flex-col justify-between shadow-xl"
               >
                 <div>
-                  {/* Image Container with measured scrim */}
                   <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
                     <img
                       src={project.image}
@@ -75,8 +74,7 @@ export const ProjectsSection: React.FC = () => {
                       referrerPolicy="no-referrer"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
-                    
-                    {/* Floating Action Button: opens live client site directly if available */}
+
                     {hasLiveUrl ? (
                       <a
                         href={project.link}
@@ -97,9 +95,8 @@ export const ProjectsSection: React.FC = () => {
                     )}
                   </div>
 
-                  {/* Card Body */}
-                  <div className="p-6 sm:p-7 space-y-3">
-                    {/* Unboxed Metadata (Category · Year · Client) */}
+                  {/* Headline-First Card Body */}
+                  <div className="p-6 space-y-2">
                     <div className="flex items-center gap-2 text-xs text-slate-400">
                       <span className="text-amber-400 font-medium">{project.category}</span>
                       <span aria-hidden="true">·</span>
@@ -107,39 +104,21 @@ export const ProjectsSection: React.FC = () => {
                       {project.client && (
                         <>
                           <span aria-hidden="true">·</span>
-                          <span className="truncate max-w-[160px]">{project.client}</span>
+                          <span className="truncate max-w-[180px]">{project.client}</span>
                         </>
                       )}
                     </div>
 
-                    {/* Title */}
                     <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-amber-400 transition-colors">
                       {project.title}
                     </h3>
-
-                    {/* Subtitle / Summary */}
-                    <p className="text-sm text-slate-300 line-clamp-2 leading-relaxed">
-                      {project.description}
-                    </p>
-
-                    {/* Highlight Box if available */}
-                    {project.highlights && (
-                      <p className="text-xs text-amber-300/90 font-medium pt-1">
-                        ★ {project.highlights}
-                      </p>
-                    )}
                   </div>
                 </div>
 
-                {/* Card Footer: Direct Live Link + Details */}
-                <div className="px-6 pb-6 sm:px-7 sm:pb-7 pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3 text-xs text-slate-400">
-                  <div className="flex flex-wrap gap-x-2 gap-y-1">
-                    {project.tags.slice(0, 3).map((tag, tIndex) => (
-                      <span key={tag} className="font-mono text-[11px] text-slate-400">
-                        {tag}{tIndex < Math.min(project.tags.length, 3) - 1 ? ' ·' : ''}
-                      </span>
-                    ))}
-                  </div>
+                <div className="px-6 pb-6 pt-3 border-t border-slate-800/80 flex items-center justify-between gap-3 text-xs text-slate-400">
+                  <span className="font-mono text-[11px] text-slate-400 truncate">
+                    {project.tags.slice(0, 2).join(' · ')}
+                  </span>
 
                   <div className="flex items-center gap-4 shrink-0">
                     {hasLiveUrl && (
@@ -155,7 +134,7 @@ export const ProjectsSection: React.FC = () => {
                       </a>
                     )}
                     <span className="text-xs font-semibold text-amber-400 group-hover:translate-x-1 transition-transform whitespace-nowrap">
-                      View Details →
+                      Details →
                     </span>
                   </div>
                 </div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp, Facebook, Github, Linkedin, Twitter } from 'lucide-react';
 import { socialLinks, SocialLink } from '../data/socials';
+import { BrandLogo } from './BrandLogo';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -26,13 +27,16 @@ export const Footer: React.FC = () => {
         <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
           
           {/* Brand Wordmark & Tagline */}
-          <div className="space-y-1 text-center lg:text-left">
-            <p className="text-sm font-bold text-white tracking-tight">
-              Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-base">PraiseGod Ese</span>
-            </p>
-            <p className="text-slate-400 font-editorial italic text-sm">
-              Building Ideas · Creating Solutions · Shaping Tomorrow.
-            </p>
+          <div className="flex items-center gap-3 text-center lg:text-left">
+            <BrandLogo size={34} className="shrink-0 hidden sm:block" />
+            <div className="space-y-0.5">
+              <p className="text-sm font-bold text-white tracking-tight">
+                Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-base">PraiseGod Ese</span>
+              </p>
+              <p className="text-slate-400 font-editorial italic text-sm">
+                Building Ideas · Creating Solutions · Shaping Tomorrow.
+              </p>
+            </div>
           </div>
 
           {/* Clean Section Links */}

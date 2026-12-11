@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, ArrowDown, Code2, Bot, Lightbulb } from 'lucide-react';
 import facePortraitImg from '../assets/images/ebaye_face_portrait_1794352146331.webp';
+import { BrandLogo } from './BrandLogo';
 
 export const Hero: React.FC = () => {
   // Dynamic typing & wiping animation
@@ -88,9 +89,9 @@ export const Hero: React.FC = () => {
               <span className="w-2 h-5 bg-amber-400 animate-pulse inline-block" />
             </div>
 
-            {/* Intro Lead Copy */}
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              I&apos;m <span className="font-semibold text-white">Ebaye PraiseGod Ese</span>, an ambitious and forward-thinking technologist passionate about engineering modern websites, participating in competitive robotics tournaments, and turning bold concepts into high-value commercial solutions.
+            {/* Concise Lead Copy */}
+            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+              <span className="font-semibold text-white">Ebaye PraiseGod Ese</span> — engineering modern websites, competitive robotics, and scalable digital ventures.
             </p>
 
             {/* Quick disciplines icons strip */}
@@ -163,10 +164,15 @@ export const Hero: React.FC = () => {
                   {/* Subtle contrast gradient at the bottom */}
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
 
-                  {/* Floating Identity Overlay */}
+                  {/* Floating Identity Overlay with Personal Brand Crest */}
                   <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-slate-900/90 backdrop-blur-md border border-slate-800 text-left">
-                    <p className="text-base font-bold text-white">Ebaye PraiseGod Ese</p>
-                    <p className="font-editorial italic text-sm text-amber-300 font-medium">Developer &amp; Robotics Innovator</p>
+                    <div className="flex items-center justify-between gap-3">
+                      <div>
+                        <p className="text-base font-bold text-white">Ebaye PraiseGod Ese</p>
+                        <p className="font-editorial italic text-sm text-amber-300 font-medium">Developer &amp; Robotics Innovator</p>
+                      </div>
+                      <BrandLogo size={36} className="shrink-0" />
+                    </div>
                     <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400 border-t border-slate-800/80 pt-2">
                       <span>Nigeria · Global Ambition</span>
                       <span className="font-mono tabular-nums text-slate-300">Team Galaxy Alum</span>
