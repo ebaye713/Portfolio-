@@ -40,15 +40,13 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, toggleDarkMode }) => {
         {/* Strict 3-Zone Top Bar Contract */}
         <div className="flex items-center justify-between gap-8 h-20">
           
-          {/* Zone 1: Brand mark & wordmark */}
+          {/* Zone 1: Brand logo */}
           <a
             href="#"
-            className="inline-flex items-center gap-2.5 text-lg sm:text-xl font-bold tracking-tight text-white hover:text-amber-400 transition-colors whitespace-nowrap shrink-0"
+            aria-label="Ebastech — Ebaye PraiseGod Ese home"
+            className="inline-flex items-center shrink-0 hover:opacity-90 transition-opacity"
           >
-            <BrandLogo size={32} className="shrink-0" />
-            <span>
-              Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-xl sm:text-2xl">PraiseGod Ese</span>
-            </span>
+            <BrandLogo variant="lg" className="shrink-0" />
           </a>
 
           {/* Zone 2: Clean single-line text navigation links */}

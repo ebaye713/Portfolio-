@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import { skillsData } from '../data/skills';
-import { CheckCircle2, RotateCw } from 'lucide-react';
-import { FlipCard } from './FlipCard';
 
 export const SkillsSection: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<
@@ -33,6 +31,7 @@ export const SkillsSection: React.FC = () => {
             {(['All', 'Development', 'Robotics & AI', 'Strategy & Mindset'] as const).map((tab) => (
               <button
                 key={tab}
+                type="button"
                 onClick={() => setActiveCategory(tab)}
                 className={`px-3.5 py-1.5 text-xs font-medium rounded-lg transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                   activeCategory === tab
@@ -46,54 +45,29 @@ export const SkillsSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Scroll-Flip Skills Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredSkills.map((skill, idx) => (
-            <FlipCard
+        {/* Compact Editorial Skills Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {filteredSkills.map((skill) => (
+            <div
               key={skill.name}
-              flipDelayMs={(idx % 3) * 100}
-              minHeightClass="min-h-[210px]"
-              ariaLabel={`Flip ${skill.name} card`}
-              front={
-                <div className="h-full p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-amber-400/40 transition-colors flex flex-col justify-between">
-                  <div className="flex items-center gap-2 text-xs text-slate-400">
-                    <span className="text-amber-400 font-medium">{skill.category}</span>
-                    <span aria-hidden="true">·</span>
-                    <span className="font-mono">{skill.level}</span>
-                  </div>
-
-                  <div className="space-y-2 pt-4">
-                    <h3 className="text-xl font-bold text-white tracking-tight">{skill.name}</h3>
-                    <p className="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-400">
-                      <RotateCw size={11} className="text-amber-400/80" />
-                      <span>Scroll or tap to flip</span>
-                    </p>
-                  </div>
+              className="group p-6 rounded-2xl bg-slate-900/55 border border-slate-800/90 hover:border-amber-400/40 hover:bg-slate-900 transition-all duration-200 flex flex-col justify-between gap-4"
+            >
+              <div>
+                <div className="flex items-center gap-2 text-xs text-slate-400 mb-2.5">
+                  <span className="text-amber-400 font-medium">{skill.category}</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="font-mono">{skill.level}</span>
                 </div>
-              }
-              back={
-                <div className="h-full p-6 rounded-2xl bg-slate-900 border border-amber-400/35 shadow-lg flex flex-col justify-between">
-                  <div>
-                    <div className="flex items-center justify-between text-xs text-amber-300 font-semibold mb-2">
-                      <span>{skill.name}</span>
-                      <RotateCw size={12} className="text-slate-500" />
-                    </div>
-                    <p className="text-xs text-slate-300 leading-relaxed mb-3">
-                      {skill.description}
-                    </p>
-                  </div>
 
-                  <div className="pt-3 border-t border-slate-800/80 space-y-1.5">
-                    {skill.highlights.map((item) => (
-                      <div key={item} className="flex items-center gap-2 text-[11px] text-slate-300">
-                        <CheckCircle2 size={12} className="text-amber-400 shrink-0" />
-                        <span>{item}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              }
-            />
+                <h3 className="text-lg font-bold text-white group-hover:text-amber-300 transition-colors">
+                  {skill.name}
+                </h3>
+              </div>
+
+              <p className="pt-3 border-t border-slate-800/80 text-xs text-slate-400 leading-relaxed">
+                {skill.highlights.join(' · ')}
+              </p>
+            </div>
           ))}
         </div>
 

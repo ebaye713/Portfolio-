@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" fill="none">
+  <defs>
+    <linearGradient id="fs-bg" x1="0" y1="0" x2="1200" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fs-gold" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="50%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="fs-emerald" x1="0" y1="0" x2="0" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="1200" height="850" fill="url(#fs-bg)" />
+
+  <!-- Corner Ribbon Accents -->
+  <path d="M0 0H290L0 260V0Z" fill="url(#fs-emerald)" />
+  <path d="M0 220L245 0H290L0 260V220Z" fill="url(#fs-gold)" />
+  <path d="M1200 850H910L1200 590V850Z" fill="url(#fs-emerald)" />
+  <path d="M1200 630L955 850H910L1200 590V630Z" fill="url(#fs-gold)" />
+
+  <!-- Outer & Inner Editorial Borders -->
+  <rect x="44" y="44" width="1112" height="762" stroke="#FBBF24" stroke-width="1.5" stroke-opacity="0.25" />
+  <rect x="56" y="56" width="1088" height="738" stroke="url(#fs-gold)" stroke-width="2.5" />
+
+  <!-- Header Brand -->
+  <text x="600" y="138" text-anchor="middle" fill="#FDE68A" font-family="Georgia, serif" font-size="26" font-weight="700" letter-spacing="6">
+    JEROFF TECH
+  </text>
+  <text x="600" y="168" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14" letter-spacing="3">
+    WWW.JEROFFTECH.COM · RC: 9013609
+  </text>
+
+  <!-- Certificate Heading -->
+  <text x="600" y="255" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="54" font-weight="700" letter-spacing="3">
+    CERTIFICATE
+  </text>
+  <text x="600" y="294" text-anchor="middle" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="7">
+    OF COMPLETION
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="420" y1="326" x2="780" y2="326" stroke="url(#fs-gold)" stroke-width="2" />
+
+  <!-- Presentation Text -->
+  <text x="600" y="382" text-anchor="middle" fill="#CBD5E1" font-family="Georgia, serif" font-style="italic" font-size="22">
+    This certificate is proudly presented to
+  </text>
+
+  <!-- Recipient Name -->
+  <text x="600" y="454" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="52" font-weight="700">
+    Ebaye PraiseGod Ese
+  </text>
+  <line x1="300" y1="476" x2="900" y2="476" stroke="#FBBF24" stroke-width="1.5" stroke-opacity="0.4" />
+
+  <!-- Program Description -->
+  <text x="600" y="532" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="21">
+    for the successful completion of the professional training program in
+  </text>
+  <text x="600" y="582" text-anchor="middle" fill="#34D399" font-family="system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="4">
+    FULL STACK WEB DEVELOPMENT
+  </text>
+
+  <!-- Gold Authenticity Seal -->
+  <g transform="translate(600, 695)">
+    <circle r="54" fill="#0F172A" stroke="url(#fs-gold)" stroke-width="4" />
+    <circle r="44" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text y="-6" text-anchor="middle" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2">
+      VERIFIED
+    </text>
+    <text y="13" text-anchor="middle" fill="#34D399" font-family="Georgia, serif" font-size="13" font-weight="700">
+      FULL STACK
+    </text>
+  </g>
+
+  <!-- Bottom Metadata Left & Right -->
+  <g transform="translate(150, 688)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">
+      2025 – 2026
+    </text>
+    <line x1="0" y1="12" x2="210" y2="12" stroke="#475569" stroke-width="1.5" />
+    <text x="0" y="34" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.5">
+      COMPLETION COHORT
+    </text>
+  </g>
+
+  <g transform="translate(815, 688)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="monospace" font-size="17" font-weight="700">
+      REF: FSW/C02500024
+    </text>
+    <line x1="0" y1="12" x2="235" y2="12" stroke="#475569" stroke-width="1.5" />
+    <text x="0" y="34" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.5">
+      JEROFF TECH REGISTRY
+    </text>
+  </g>
+</svg>

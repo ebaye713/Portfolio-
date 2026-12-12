@@ -26,17 +26,12 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
           
-          {/* Brand Wordmark & Tagline */}
+          {/* Brand Wordmark */}
           <div className="flex items-center gap-3 text-center lg:text-left">
-            <BrandLogo size={34} className="shrink-0 hidden sm:block" />
-            <div className="space-y-0.5">
-              <p className="text-sm font-bold text-white tracking-tight">
-                Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-base">PraiseGod Ese</span>
-              </p>
-              <p className="text-slate-400 font-editorial italic text-sm">
-                Building Ideas · Creating Solutions · Shaping Tomorrow.
-              </p>
-            </div>
+            <BrandLogo variant="md" className="shrink-0" />
+            <p className="text-sm font-bold text-white tracking-tight">
+              Ebaye <span className="font-editorial italic font-semibold text-amber-400 text-base">PraiseGod Ese</span>
+            </p>
           </div>
 
           {/* Clean Section Links */}

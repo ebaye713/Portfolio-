@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Copy, Check, Send, CheckCircle2, ArrowRight, ArrowLeft, Sparkles, User, AtSign, Briefcase, MessageSquare, Facebook, Github, Linkedin, Twitter } from 'lucide-react';
-import { socialLinks } from '../data/socials';
+import { Copy, Check, Send, ArrowRight, ArrowLeft, Sparkles, User, AtSign, Briefcase, MessageSquare } from 'lucide-react';
 
 export const ContactSection: React.FC = () => {
   const email = "ebayepatience@gmail.com";
@@ -19,15 +18,6 @@ export const ContactSection: React.FC = () => {
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
-
-  const opportunities = [
-    "Web development opportunities",
-    "Freelance client projects",
-    "Technology & AI collaborations",
-    "Robotics & engineering tournaments",
-    "Business partnerships & ventures",
-    "Learning & networking opportunities"
-  ];
 
   const projectTypes = [
     { id: "Web Development", label: "Web Development", desc: "Responsive websites & web apps" },
@@ -122,48 +112,38 @@ export const ContactSection: React.FC = () => {
     <section id="contact" className="py-24 border-t border-slate-900 bg-slate-950 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Section Header */}
-        <div className="space-y-2 mb-16">
-          <p className="text-xs uppercase font-mono tracking-widest text-amber-400">07. LET&apos;S CONNECT</p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Let&apos;s Build Something <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">Meaningful Together.</span>
+        {/* Headline-Only Section Header */}
+        <div className="space-y-2 mb-14">
+          <p className="text-xs uppercase font-mono tracking-widest text-amber-400">08. LET&apos;S CONNECT</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight text-balance">
+            Let&apos;s Build Something{' '}
+            <span className="font-editorial italic font-semibold text-amber-300 text-[1.08em]">
+              Meaningful Together.
+            </span>
           </h2>
-          <p className="text-slate-400 max-w-2xl text-base">
-            Whether you have a commercial web project, a robotics engineering venture, or want to discuss an innovative idea, my inbox is open.
-          </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          
-          {/* Left Column: Opportunities List & Quick Contact */}
-          <div className="lg:col-span-5 space-y-8">
-            {/* What I'm Open To */}
-            <div className="p-7 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
-              <h3 className="text-base font-bold text-white">Areas of Collaboration:</h3>
-              <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300">
-                {opportunities.map((opp) => (
-                  <li key={opp} className="flex items-center gap-2.5">
-                    <CheckCircle2 size={16} className="text-amber-400 shrink-0" />
-                    <span>{opp}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 
-            {/* Direct Email Card */}
-            <div className="p-7 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-4">
-              <div className="space-y-1">
-                <p className="text-xs uppercase font-mono tracking-wider text-slate-400">Direct Email Contact</p>
+          {/* Left Column: Direct Email Card */}
+          <div className="lg:col-span-5">
+            <div className="p-7 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-5">
+              <div className="space-y-1.5">
+                <p className="text-xs uppercase font-mono tracking-wider text-slate-400">Direct Email</p>
                 <p className="text-lg font-bold text-white font-mono break-all">{email}</p>
+                <p className="text-xs text-slate-400">
+                  Open for commercial web builds, robotics engineering, and digital ventures.
+                </p>
               </div>
 
-              <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="flex flex-wrap items-center gap-3 pt-1">
                 <button
+                  type="button"
                   onClick={handleCopyEmail}
-                  className="flex items-center gap-2 px-4 py-2.5 text-xs font-semibold text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-xl transition-colors shadow-sm"
+                  className="flex items-center gap-2 px-4 py-2.5 text-xs font-semibold text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-xl transition-colors shadow-sm cursor-pointer"
                 >
                   {copied ? <Check size={14} className="text-slate-950" /> : <Copy size={14} />}
-                  <span>{copied ? 'Copied to Clipboard!' : 'Copy Email Address'}</span>
+                  <span>{copied ? 'Copied!' : 'Copy Email'}</span>
                 </button>
 
                 <a
@@ -173,28 +153,6 @@ export const ContactSection: React.FC = () => {
                   <span>Open Mail App</span>
                   <ArrowRight size={14} />
                 </a>
-              </div>
-
-              <div className="pt-4 border-t border-slate-800/80 space-y-2.5">
-                <p className="text-xs uppercase font-mono tracking-wider text-slate-400">Social Profiles</p>
-                <div className="flex flex-wrap items-center gap-2">
-                  {socialLinks.map((social) => (
-                    <a
-                      key={social.id}
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={social.label}
-                      className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-slate-300 hover:text-slate-950 bg-slate-950 hover:bg-amber-400 rounded-xl border border-slate-800 hover:border-amber-400 transition-colors"
-                    >
-                      {social.id === 'github' && <Github size={14} />}
-                      {social.id === 'facebook' && <Facebook size={14} />}
-                      {social.id === 'linkedin' && <Linkedin size={14} />}
-                      {social.id === 'twitter' && <Twitter size={14} />}
-                      <span>{social.name}</span>
-                    </a>
-                  ))}
-                </div>
               </div>
             </div>
           </div>

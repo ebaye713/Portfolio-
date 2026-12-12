@@ -84,28 +84,28 @@ export const experienceAchievements = [
     year: "2025 – 2026",
     title: "International Robotics Competitor & Team Lead",
     organization: "Team Galaxy / FIRST & Coding Age Circuit",
-    description: "Represented Team Galaxy in competitive robotics tournaments. Designed, assembled, and programmed arena robots, overcoming live match challenges under strict timing constraints.",
+    description: "Designed, built, and programmed tournament robots under strict match timing constraints.",
     metric: "Finalist Placement"
   },
   {
     year: "2025 – 2026",
     title: "Lead Web Developer & Digital Brand Consultant",
-    organization: "10+ Live UK & International Client Websites",
-    description: "Engineered and deployed responsive commercial websites across London automotive workshops (AA Autos, Coborn Motors), heritage craft & cobbler ateliers (Soles & Heels Millharbour, Well Heeled), UK hospitality & fashion retail (Pitta Santorini, Nagina Grill, PrettyAngel's, Cut Label), renewable energy (Kenuch Solar), and event styling (Awa Decoration).",
-    metric: "10 Live Client Sites"
+    organization: "Commercial Web Portfolio",
+    description: "Engineered and deployed 10+ production websites across UK automotive, hospitality, fashion retail, and clean energy.",
+    metric: "10+ Live Client Sites"
   },
   {
     year: "2024 – 2026",
     title: "Lead Hardware & Firmware Prototyper",
     organization: "GIDEL Robotics Project",
-    description: "Spearheaded hardware construction, multi-axis mechanical articulation, and microcontroller sensory feedback loops for precision automated manipulation.",
+    description: "Built multi-axis mechanical actuation and closed-loop microcontroller sensor calibration.",
     metric: "2mm Positioning Precision"
   },
   {
     year: "Continuous",
     title: "Self-Driven Tech & Innovation Researcher",
-    organization: "Continuous Learning & Experimentation",
-    description: "Constantly expanding mastery across full-stack web engineering, Python, artificial intelligence, and digital business creation with an unshakeable belief that your background never limits your imagination.",
+    organization: "Applied R&D",
+    description: "Continuous engineering research across full-stack architecture, Python automation, and applied AI.",
     metric: "Daily Dedication"
   }
 ];

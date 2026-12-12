@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" fill="none">
+  <defs>
+    <linearGradient id="cert-bg" x1="0" y1="0" x2="1200" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7" />
+      <stop offset="100%" stop-color="#F5EFE6" />
+    </linearGradient>
+    <linearGradient id="cert-gold" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B45309" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+    <linearGradient id="cert-purple" x1="0" y1="0" x2="0" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B0764" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Parchment Canvas -->
+  <rect width="1200" height="850" fill="url(#cert-bg)" />
+
+  <!-- Corner Ribbon Accents -->
+  <path d="M0 0H290L0 260V0Z" fill="url(#cert-purple)" />
+  <path d="M0 220L245 0H290L0 260V220Z" fill="url(#cert-gold)" />
+  <path d="M1200 850H910L1200 590V850Z" fill="url(#cert-purple)" />
+  <path d="M1200 630L955 850H910L1200 590V630Z" fill="url(#cert-gold)" />
+
+  <!-- Outer & Inner Editorial Borders -->
+  <rect x="44" y="44" width="1112" height="762" stroke="#1E1B4B" stroke-width="2" stroke-opacity="0.22" />
+  <rect x="56" y="56" width="1088" height="738" stroke="url(#cert-gold)" stroke-width="2.5" />
+
+  <!-- Header Brand -->
+  <text x="600" y="138" text-anchor="middle" fill="#3B0764" font-family="Georgia, serif" font-size="26" font-weight="700" letter-spacing="6">
+    JEROFF TECH
+  </text>
+  <text x="600" y="168" text-anchor="middle" fill="#78716C" font-family="system-ui, sans-serif" font-size="14" letter-spacing="3">
+    WWW.JEROFFTECH.COM · RC: 9013609
+  </text>
+
+  <!-- Certificate Heading -->
+  <text x="600" y="255" text-anchor="middle" fill="#0F172A" font-family="Georgia, serif" font-size="54" font-weight="700" letter-spacing="3">
+    CERTIFICATE
+  </text>
+  <text x="600" y="294" text-anchor="middle" fill="#B45309" font-family="system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="7">
+    OF COMPLETION
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="420" y1="326" x2="780" y2="326" stroke="url(#cert-gold)" stroke-width="2" />
+
+  <!-- Presentation Text -->
+  <text x="600" y="382" text-anchor="middle" fill="#475569" font-family="Georgia, serif" font-style="italic" font-size="22">
+    This certificate is proudly presented to
+  </text>
+
+  <!-- Recipient Name -->
+  <text x="600" y="454" text-anchor="middle" fill="#1E1B4B" font-family="Georgia, serif" font-size="52" font-weight="700">
+    Ebaye PraiseGod Ese
+  </text>
+  <line x1="300" y1="476" x2="900" y2="476" stroke="#1E1B4B" stroke-width="1.5" stroke-opacity="0.35" />
+
+  <!-- Program Description -->
+  <text x="600" y="532" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="21">
+    for the successful completion of the professional training program in
+  </text>
+  <text x="600" y="582" text-anchor="middle" fill="#3B0764" font-family="system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="4">
+    FRONTEND WEB DEVELOPMENT
+  </text>
+
+  <!-- Gold Authenticity Seal -->
+  <g transform="translate(600, 695)">
+    <circle r="54" fill="#FEF3C7" stroke="url(#cert-gold)" stroke-width="4" />
+    <circle r="44" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text y="-6" text-anchor="middle" fill="#92400E" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2">
+      VERIFIED
+    </text>
+    <text y="13" text-anchor="middle" fill="#78350F" font-family="Georgia, serif" font-size="13" font-weight="700">
+      AUTHENTIC
+    </text>
+  </g>
+
+  <!-- Bottom Metadata Left & Right -->
+  <g transform="translate(150, 688)">
+    <text x="0" y="0" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">
+      17th October, 2025
+    </text>
+    <line x1="0" y1="12" x2="210" y2="12" stroke="#94A3B8" stroke-width="1.5" />
+    <text x="0" y="34" fill="#64748B" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.5">
+      DATE AWARDED
+    </text>
+  </g>
+
+  <g transform="translate(830, 688)">
+    <text x="0" y="0" fill="#0F172A" font-family="monospace" font-size="17" font-weight="700">
+      REF: FWD/C02500015
+    </text>
+    <line x1="0" y1="12" x2="220" y2="12" stroke="#94A3B8" stroke-width="1.5" />
+    <text x="0" y="34" fill="#64748B" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.5">
+      JEROFF TECH REGISTRY
+    </text>
+  </g>
+</svg>
